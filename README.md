@@ -3,7 +3,7 @@ Crash Course Video: https://youtu.be/m0Ff6Jkdf-U
 
 Scripting examples and tools for QTM.  Lua and Python are supported in the QTM Scripting Interface.  But for now these examples are all in Python.
 ## Installation
-1. Download the repo to your machine.
+1. Download the repo to your machine: [Download ZIP](https://github.com/qualisys/qtm-scripting/archive/refs/heads/main.zip) and extract it, or `git clone https://github.com/qualisys/qtm-scripting.git`.
 2. In QTM Project Options->Miscellaneous->Scripting:
     - Set Language to Python (this only affects which terminal is shown)
     - Add the Python file "startup_demo_scripts.py"
@@ -31,7 +31,7 @@ This repository contains example scripts and useful script based tools for QTM.
     - Invoke the pip installer with a command like this, "python -m pip install numpy"
     
 ## Documentation
-https://qualisys.github.io/qtm-scripting/
+[QTM Scripting Interface API reference](https://qualisys.github.io/qtm-scripting/), with a version for each QTM release.
 
 ## External Links
 1. [This Repository](https://github.com/qualisys/qtm-scripting.git)
